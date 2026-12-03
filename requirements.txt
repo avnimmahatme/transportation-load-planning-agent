@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pandas
+numpy
+openpyxl
+ortools
+google-cloud-bigquery
+google-cloud-bigquery-storage
+db-dtypes
+pyarrow
